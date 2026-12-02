@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1038" height="460" viewBox="-394 -246 1038 460">
+<rect x="-394" y="-246" width="1038" height="460" fill="#1b1f27"/>
+<text x="-366" y="-208" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Enterprise OSPF LSDB Optimization — Stub, Totally Stubby & NSSA Architecture</text><line x1="-366" y1="-196" x2="616" y2="-196" stroke="#334155" stroke-width="1.2"/>
+<line x1="-267.0" y1="-77.5" x2="33.0" y2="22.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="-233.8" cy="-66.4" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="-0.2" cy="11.4" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+
+<g transform="translate(-298.0,-99.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="-267.0" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R1</text>
+
+<g transform="translate(-298.0,100.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="-267.0" y="92" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R2</text>
+
+<g transform="translate(2.0,0.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="33.0" y="-8" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R3</text>
+
+<g transform="translate(252.0,0.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="283.0" y="-8" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R4</text>
+
+<g transform="translate(502.0,0.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="533.0" y="-8" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R5</text>
+<svg x="-200" y="-80" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#e95c50">Area 2 (Stub)</text></svg>
+<svg x="-200" y="80" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#e95c50">Area 3</text></svg>
+<svg x="100" y="-20" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#e95c50">Area 0</text></svg>
+<svg x="350" y="-20" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#e95c50">Area 1 (NSSA)</text></svg>
+<svg x="-150" y="-30" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">10.0.13.0/24</text></svg>
+<svg x="-150" y="40" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">10.0.23.0/24</text></svg>
+<svg x="100" y="15" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">10.0.34.0/24</text></svg>
+<svg x="350" y="15" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">10.0.45.0/24</text></svg>
+<svg x="-350" y="-140" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">Loopback0: 10.0.1.1/32</text></svg>
+<svg x="-350" y="150" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">Loopback0: 10.0.2.2/32</text></svg>
+<svg x="0" y="-40" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">Loopback0: 10.0.3.3/32</text></svg>
+<svg x="250" y="-40" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">Loopback0: 10.0.4.4/32</text></svg>
+<svg x="500" y="-40" overflow="visible"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="sans-serif" font-size="12" fill="#f1f5f9">Loopback0: 10.0.5.5/32</text></svg>
+</svg>
